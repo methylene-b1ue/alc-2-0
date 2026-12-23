@@ -26,6 +26,19 @@
 | R7c | HOMO, LUMO visualization, electrostatic potential map | M6 |
 | R7d | 2D 전하 밀도 표시 (electron-rich, electron-deficient) | M6 |
 | R8 | IR, NMR | M7 |
+| R9 | 한 작업보드에서 만든 여러 메커니즘을 한 눈에 보기 | M2 |
+| R10 | Lucy 전용 대화 탭, 앱 내 요청 수행(그려 주기, 출발 물질 세팅) | M4 |
+| R11 | Retrosynthesis 제안 | M5.5 |
+| R12 | 메커니즘과 분자 구조(2D·3D) 파일 내보내기 | M2, M5 |
+
+## 추가 요구사항 (2026-12-23, UI 시안 피드백)
+
+- 이 앱은 분자 자체보다 **전체 메커니즘을 공부**하기 위한 앱이다. 메커니즘이 화면의 주인공이고, 한 보드의 메커니즘 여러 개를 동시에 본다. (R9)
+- Lucy는 조교이자 대화 상대이고, 앱 내 요청을 수행한다. 전용 탭을 가진다. (R10)
+- Retrosynthesis가 필요하다. (R11)
+- 메커니즘과 2D·3D 구조를 파일로 내보낼 수 있어야 한다. (R12)
+- 색은 Cyberpunk: Edgerunners의 Lucy에서 온 **화이트–마젠타**를 컨셉으로 한다.
+- 좌우 스위칭 설정은 지금은 필요없다. 확대경 방식은 유지한다.
 
 ## 작업 방식
 
