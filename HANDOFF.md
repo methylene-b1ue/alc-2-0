@@ -2,22 +2,20 @@
 
 새 세션이 가장 먼저 읽는 문서. 현재 상태만 담고 짧게 유지한다. 지난 기록은 git log에 있다.
 
-## 현재 상태 (2026-12-22)
+## 현재 상태 (2026-12-23)
 
-- 단계: 설계 완료, **사용자 승인 대기**. 앱 코드는 아직 없다.
+- 단계: 설계와 UI 시안 승인 완료. **M0 시작 가능**. 앱 코드는 아직 없다.
 - 브랜치: `claude/vibrant-keller-6lh73k`
+- UI 시안: https://claude.ai/artifact/2FPDTLEQri8Ty55e9YbwDR (artboard 14개)
 
 ## 다음 할 일
 
-1. 아래 "사용자 결정 대기" 항목의 답을 받아 `docs/DECISIONS.md`의 상태를 갱신한다.
-2. 승인되면 `docs/ROADMAP.md`의 M0를 시작한다.
+1. `docs/ROADMAP.md`의 M0를 시작한다 (Vite + React + TS 골격, `npm run check`, WebKit CI, Cloudflare 배포).
+2. M0에서 Cloudflare 계정 연결이 필요하다. 사용자에게 계정 접근을 요청할 것.
 
 ## 사용자 결정 대기
 
-- D4: 배포와 동기화에 Cloudflare 사용 (계정 필요)
-- D7: Lucy 기본 모델과 월 예산 한도 (제안: Opus 5.6, $30)
-- 마일스톤 순서
-- UI 시안 (링크는 `docs/UX.md`)
+- D10: retro 엔진 구성 (제안: 규칙 엔진이 만들고 Lucy는 후보 제시와 설명)
 
 ## 주의할 점
 
